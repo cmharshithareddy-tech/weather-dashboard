@@ -1,0 +1,298 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    background:linear-gradient(135deg,#4facfe,#00c6fb);
+    transition:0.5s;
+}
+
+.container{
+    width:100%;
+    max-width:1000px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(15px);
+    border-radius:20px;
+    padding:30px;
+    color:white;
+    box-shadow:0 8px 30px rgba(0,0,0,.25);
+}
+
+header{
+    text-align:center;
+}
+
+h1{
+    font-size:2.2rem;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    opacity:.9;
+    margin-bottom:15px;
+}
+
+#themeBtn{
+    padding:10px 20px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    background:#222;
+    color:white;
+    transition:.3s;
+    margin-bottom:20px;
+}
+
+#themeBtn:hover{
+    transform:scale(1.05);
+}
+
+.search-box{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    justify-content:center;
+    margin-bottom:20px;
+}
+
+.search-box input{
+    flex:1;
+    min-width:250px;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    outline:none;
+    font-size:16px;
+}
+
+.search-box button{
+    padding:14px 18px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    color:white;
+    transition:.3s;
+}
+
+#searchBtn{
+    background:#0d6efd;
+}
+
+#searchBtn:hover{
+    background:#084298;
+}
+
+#locationBtn{
+    background:#28a745;
+}
+
+#locationBtn:hover{
+    background:#1d7d34;
+}
+
+.loader{
+    display:none;
+    text-align:center;
+    font-size:20px;
+    margin:20px 0;
+}
+
+.error{
+    text-align:center;
+    color:#ffdede;
+    margin-bottom:15px;
+}
+
+.weather-card{
+    display:none;
+    animation:fade .6s ease;
+}
+
+.weather-card img{
+    width:120px;
+    display:block;
+    margin:10px auto;
+}
+
+#cityName{
+    text-align:center;
+    margin-top:10px;
+}
+
+#description{
+    text-align:center;
+    text-transform:capitalize;
+    margin-bottom:25px;
+}
+
+.info{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:18px;
+}
+
+.card{
+    background:rgba(255,255,255,.2);
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    background:rgba(255,255,255,.3);
+}
+
+.card h3{
+    margin-bottom:10px;
+    font-size:18px;
+}
+
+.card p{
+    font-size:20px;
+    font-weight:600;
+}
+
+.date-time{
+    text-align:center;
+    margin:30px 0;
+    line-height:2;
+    font-size:18px;
+}
+
+.forecast{
+    margin-top:30px;
+}
+
+.forecast h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.forecast-cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
+    gap:15px;
+}
+
+.forecast-card{
+    background:rgba(255,255,255,.2);
+    padding:15px;
+    border-radius:15px;
+    text-align:center;
+    transition:.3s;
+}
+
+.forecast-card:hover{
+    transform:scale(1.05);
+}
+
+.forecast-card img{
+    width:70px;
+}
+
+.history{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.history button{
+    padding:8px 15px;
+    border:none;
+    border-radius:20px;
+    background:white;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.history button:hover{
+    background:#ddd;
+}
+
+#refreshBtn{
+    display:block;
+    margin:30px auto 0;
+    padding:12px 30px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    background:#ff9800;
+    color:white;
+    transition:.3s;
+}
+
+#refreshBtn:hover{
+    background:#ef6c00;
+}
+
+footer{
+    text-align:center;
+    margin-top:30px;
+    opacity:.9;
+}
+
+.dark-mode{
+    background:#121212 !important;
+}
+
+.dark-mode .container{
+    background:rgba(25,25,25,.92);
+}
+
+.dark-mode input{
+    background:#333;
+    color:white;
+}
+
+.dark-mode .card,
+.dark-mode .forecast-card{
+    background:rgba(255,255,255,.08);
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@media(max-width:768px){
+
+.search-box{
+    flex-direction:column;
+}
+
+.search-box input,
+.search-box button{
+    width:100%;
+}
+
+.info{
+    grid-template-columns:1fr;
+}
+
+.forecast-cards{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.container{
+    padding:20px;
+}
+
+}

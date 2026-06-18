@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard Pro</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <h1>🌤 Weather Dashboard</h1>
+            <p class="subtitle">Real-Time Weather Using REST API</p>
+
+            <button id="themeBtn">
+                🌙 Dark Mode
+            </button>
+        </header>
+
+        <!-- Search -->
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="city"
+                placeholder="Enter city name">
+
+            <button id="searchBtn">
+                🔍 Search
+            </button>
+
+            <button id="locationBtn">
+                📍 My Location
+            </button>
+
+        </div>
+
+        <!-- Search History -->
+        <div id="history" class="history"></div>
+
+        <!-- Loader -->
+        <div id="loader" class="loader">
+            Loading...
+        </div>
+
+        <!-- Error -->
+        <p id="error" class="error"></p>
+
+        <!-- Weather Card -->
+        <div id="weatherCard" class="weather-card">
+
+            <img id="icon" alt="Weather Icon">
+
+            <h2 id="cityName"></h2>
+
+            <p id="description"></p>
+
+            <div class="info">
+
+                <div class="card">
+                    <h3>🌡 Temperature</h3>
+                    <p id="temp"></p>
+                </div>
+
+                <div class="card">
+                    <h3>🤗 Feels Like</h3>
+                    <p id="feels"></p>
+                </div>
+
+                <div class="card">
+                    <h3>💧 Humidity</h3>
+                    <p id="humidity"></p>
+                </div>
+
+                <div class="card">
+                    <h3>🌬 Wind Speed</h3>
+                    <p id="wind"></p>
+                </div>
+
+                <div class="card">
+                    <h3>📊 Pressure</h3>
+                    <p id="pressure"></p>
+                </div>
+
+                <div class="card">
+                    <h3>👀 Visibility</h3>
+                    <p id="visibility"></p>
+                </div>
+
+                <div class="card">
+                    <h3>🌅 Sunrise</h3>
+                    <p id="sunrise"></p>
+                </div>
+
+                <div class="card">
+                    <h3>🌇 Sunset</h3>
+                    <p id="sunset"></p>
+                </div>
+
+            </div>
+
+            <!-- Date & Time -->
+            <div class="date-time">
+                <p id="date"></p>
+                <p id="time"></p>
+            </div>
+
+            <!-- Forecast -->
+            <div id="forecast" class="forecast">
+
+                <h2>📅 5-Day Forecast</h2>
+
+                <div id="forecastCards" class="forecast-cards"></div>
+
+            </div>
+
+            <button id="refreshBtn">
+                🔄 Refresh
+            </button>
+
+        </div>
+
+        <footer>
+            ❤️ Designed by <strong>Harshitha Reddy</strong>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
